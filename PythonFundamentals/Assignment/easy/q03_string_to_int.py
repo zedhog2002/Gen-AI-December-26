@@ -22,14 +22,19 @@
 # ============================================================
 
 def convert_to_int(value):
+    value = int(value)
+    print("The number is:",value)
+    print("Type:", type(value))
     # Convert the string value to int and return it.
     pass
 
 
 class Main:
     def run(self):
+        a = input("Enter first number: ")
+        convert_to_int(a)
         # Accept input, call convert_to_int, print the number and its type.
-        pass
+
 
 
 if __name__ == "__main__":

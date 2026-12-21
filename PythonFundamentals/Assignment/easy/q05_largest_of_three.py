@@ -24,11 +24,14 @@
 
 def largest_of_three(a, b, c):
     # Return the largest of the three numbers.
+    print("Largest:" , max(a, b, c))
     pass
 
 
 class Main:
     def run(self):
+        a, b, c = int(input()), int(input()), int(input())
+        largest_of_three(a, b, c)
         # Accept three integers, call largest_of_three, print the result.
         pass
 

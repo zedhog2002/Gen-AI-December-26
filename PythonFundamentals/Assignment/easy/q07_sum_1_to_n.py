@@ -21,12 +21,15 @@
 # ============================================================
 
 def sum_1_to_n(n):
+    print("Sum:",((n)*(n+1)//2))
     # Return the sum of numbers from 1 to n.
     pass
 
 
 class Main:
     def run(self):
+        n = int(input("Enter a number: "))
+        sum_1_to_n(n)
         # Accept n, call sum_1_to_n, print the result.
         pass
 

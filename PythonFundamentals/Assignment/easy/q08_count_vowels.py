@@ -22,12 +22,21 @@
 
 def count_vowels(sentence):
     # Return the number of vowels in sentence.
+    count = 0
+    for i in sentence:
+        if i.lower() in "aeiou":
+            count+=1
+        else:
+            pass
+    print("Vowels:", count)
     pass
 
 
 class Main:
     def run(self):
         # Accept a sentence, call count_vowels, print the result.
+        sentence = input("Give me a sentence: ")
+        count_vowels(sentence)
         pass
 
 

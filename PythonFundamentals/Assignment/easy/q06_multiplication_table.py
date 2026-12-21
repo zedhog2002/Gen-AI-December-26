@@ -30,12 +30,16 @@
 # ============================================================
 
 def multiplication_table(n):
+    for i in range(1, 11):
+        print(f"{n} x {i} = {n * i}")
     # Print the multiplication table of n from 1 to 10.
     pass
 
 
 class Main:
     def run(self):
+        a = int(input("Enter a number: "))
+        multiplication_table(a)
         # Accept n and call multiplication_table.
         pass
 
