@@ -21,14 +21,17 @@
 # ============================================================
 
 def factorial(n):
-    # Return n factorial.
-    pass
+    if n == 0:
+        return 1
+    return n * factorial(n-1)
+
 
 
 class Main:
     def run(self):
-        # Accept n, call factorial, print the result.
-        pass
+        n = int(input())
+        print(factorial(n))
+
 
 
 if __name__ == "__main__":

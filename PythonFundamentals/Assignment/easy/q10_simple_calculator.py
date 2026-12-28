@@ -24,13 +24,22 @@
 
 def calculate(a, b, operator):
     # Return the result of a operator b.
-    pass
+    if operator == "+":
+        print( a + b )
+    elif operator == "-":
+        print( a - b )
+    elif operator == "*":
+        print( a * b )
+    elif operator == "/":
+        print( a / b )
 
 
 class Main:
     def run(self):
-        # Accept two numbers and an operator, call calculate, print the result.
-        pass
+        a = int(input("Give me a number: "))
+        b = int(input("Give me another number: "))
+        operator = input("Give me a operator: ")
+        return calculate(a, b, operator)
 
 
 if __name__ == "__main__":

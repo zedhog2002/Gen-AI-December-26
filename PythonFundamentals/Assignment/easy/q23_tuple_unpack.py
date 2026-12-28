@@ -22,14 +22,16 @@
 # ============================================================
 
 def unpack_point(point):
-    # Unpack the tuple and return x and y.
-    pass
+    a = point[0]
+    b = point[1]
+    print("x=",a)
+    print("y=",b)
 
 
 class Main:
     def run(self):
-        # Create point = (10, 20), call unpack_point, print x and y.
-        pass
+        point = (10,5)
+        unpack_point(point)
 
 
 if __name__ == "__main__":

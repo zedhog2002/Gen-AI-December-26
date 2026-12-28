@@ -31,13 +31,14 @@
 
 def print_1_to_10():
     # Print numbers from 1 to 10, one per line.
-    pass
+    for i in range(1, 11):
+        print(i)
 
 
 class Main:
     def run(self):
         # Call print_1_to_10.
-        pass
+        print_1_to_10()
 
 
 if __name__ == "__main__":

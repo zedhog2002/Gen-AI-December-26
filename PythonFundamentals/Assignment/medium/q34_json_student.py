@@ -20,20 +20,32 @@
 # 2. The Main class below
 #
 # ============================================================
+import json
+
 
 def student_to_json(student):
     # Convert the dictionary to a JSON string and return it.
+    json_str = json.dumps(student)
+    return json_str
+
     pass
 
 
 def json_to_student(json_data):
     # Convert the JSON string back to a dictionary and return it.
+    student_dict = json.loads(json_data)
+    return student_dict
     pass
 
 
 class Main:
     def run(self):
         # Create the student dict, print the JSON string, then print the name.
+        student = {"name":"Rahul","age":"21"}
+        jsonied = student_to_json(student)
+        print(jsonied)
+        jsonied2 = json_to_student(jsonied)
+        print(jsonied2)
         pass
 
 

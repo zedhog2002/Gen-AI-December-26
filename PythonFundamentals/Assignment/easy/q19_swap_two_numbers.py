@@ -23,14 +23,17 @@
 # ============================================================
 
 def swap_numbers(a, b):
-    # Return the swapped values.
-    pass
+    temp = a
+    a = b
+    b = temp
+    return a, b
 
 
 class Main:
     def run(self):
-        # Accept two integers, call swap_numbers, print the swapped values.
-        pass
+        a = int(input("Enter first number: "))
+        b = int(input("Enter second number: "))
+        print(swap_numbers(a, b))
 
 
 if __name__ == "__main__":

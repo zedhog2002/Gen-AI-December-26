@@ -27,19 +27,23 @@
 
 def create_student(name, marks):
     # Return a student dictionary.
-    pass
+    student = {"name": name, "marks": marks}
+    print(student)
+    return student
 
 
 def update_marks(student, marks):
-    # Update the marks in the student dictionary and return it.
-    pass
+    student["marks"] = marks
+    return student
 
 
 class Main:
     def run(self):
-        # Create the student, print values, update marks, print updated marks.
-        pass
-
+        name = "Rahul"
+        marks = 88
+        student = create_student(name, marks)
+        update_marks(student, 91)
+        print(student)
 
 if __name__ == "__main__":
     Main().run()

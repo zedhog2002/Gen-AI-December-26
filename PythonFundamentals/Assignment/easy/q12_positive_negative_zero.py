@@ -22,13 +22,20 @@
 
 def classify_number(n):
     # Return Positive, Negative, or Zero.
-    pass
+    if n >= 0:
+        if n == 0:
+            print("Zero")
+        else:
+            print("Positive Number")
+    else:
+        print("Negative Number")
 
 
 class Main:
     def run(self):
         # Accept an integer, call classify_number, print the result.
-        pass
+        integer_number = int(input("Enter an integer: "))
+        classify_number(integer_number)
 
 
 if __name__ == "__main__":

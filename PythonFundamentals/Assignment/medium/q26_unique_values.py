@@ -21,15 +21,21 @@
 # ============================================================
 
 def unique_values(numbers):
-    # Return unique values, keeping the first occurrence of each number.
-    pass
+    unique_numbers = []
+    for i in range(len(numbers)):
+        if numbers.count(numbers[i]) > 1 and numbers[i] not in unique_numbers:
+            unique_numbers.append(numbers[i])
+        elif numbers[i] not in unique_numbers:
+            unique_numbers.append(numbers[i])
+    return unique_numbers
+
 
 
 class Main:
     def run(self):
-        # Accept space-separated integers, call unique_values, print the list.
-        pass
-
+        numbers = list(input("enter numbers with space in between: ").split())
+        unique_numbers = unique_values(numbers)
+        print(unique_numbers)
 
 if __name__ == "__main__":
     Main().run()

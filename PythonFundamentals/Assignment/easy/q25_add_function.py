@@ -22,14 +22,15 @@
 # ============================================================
 
 def add(a, b):
-    # Return the sum of a and b.
-    pass
+    return a+b
 
 
 class Main:
     def run(self):
-        # Accept two integers, call add, print the result.
-        pass
+        a = int(input("Enter first number: "))
+        b = int(input("Enter second number: "))
+        addi = add(a, b)
+        print(addi)
 
 
 if __name__ == "__main__":

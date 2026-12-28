@@ -21,15 +21,16 @@
 # ============================================================
 
 def is_palindrome(word):
-    # Return True if word is a palindrome, otherwise False.
-    pass
+    for i in range (len(word)):
+        if word[i] != word[-1-i]:
+            return False
+    return True
 
 
 class Main:
     def run(self):
-        # Accept a word, call is_palindrome, print the result.
-        pass
-
+        word = input("Enter a word: ")
+        print(is_palindrome(word))
 
 if __name__ == "__main__":
     Main().run()

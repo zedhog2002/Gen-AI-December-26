@@ -21,15 +21,13 @@
 # ============================================================
 
 def reverse_string(text):
-    # Return the reversed string.
-    pass
+    return text[::-1]
 
 
 class Main:
     def run(self):
-        # Accept a string, call reverse_string, print the result.
-        pass
-
+        s = input("Enter a string: ")
+        print(reverse_string(s))
 
 if __name__ == "__main__":
     Main().run()

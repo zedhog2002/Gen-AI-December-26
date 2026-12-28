@@ -29,15 +29,19 @@
 # ============================================================
 
 def sort_students_by_marks(students):
-    # Return students sorted by marks from highest to lowest.
-    pass
+    sorted = []
+
 
 
 class Main:
     def run(self):
-        # Create the given student list, call sort_students_by_marks, print the result.
-        pass
-
+        students = [
+          {"name": "Rahul", "marks": 78},
+          {"name": "Amit", "marks": 91},
+          {"name": "Karan", "marks": 85},
+        ]
+        sorted = sort_students_by_marks(students)
+        print(sorted)
 
 if __name__ == "__main__":
     Main().run()

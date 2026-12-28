@@ -21,14 +21,13 @@
 # ============================================================
 
 def string_length(text):
-    # Return the length of text.
-    pass
+    return len(text)
 
 
 class Main:
     def run(self):
-        # Accept a string, call string_length, print the result.
-        pass
+        string = input("Enter a string: ")
+        print(string_length(string))
 
 
 if __name__ == "__main__":

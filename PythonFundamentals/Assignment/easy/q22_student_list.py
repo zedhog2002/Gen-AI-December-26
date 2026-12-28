@@ -25,14 +25,18 @@
 # ============================================================
 
 def build_student_list(names):
-    # Return a list of student names.
-    pass
+    return list(names)
 
 
 class Main:
     def run(self):
-        # Accept five names, call build_student_list, print the list.
-        pass
+        names = []
+        for _ in range(5):
+            name = input().strip()
+            names.append(name)
+
+        student_list = build_student_list(names)
+        print(student_list)
 
 
 if __name__ == "__main__":

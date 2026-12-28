@@ -22,15 +22,15 @@
 # ============================================================
 
 def even_squares(numbers):
-    # Return squares of the even numbers using a list comprehension.
-    pass
+    list = [x**2 for x in numbers if x%2 == 0]
+    return list
 
 
 class Main:
     def run(self):
-        # Use numbers = [1, 2, 3, 4, 5, 6], call even_squares, print the list.
-        pass
-
+        numbers = [1, 2, 3, 4, 5, 6]
+        res = even_squares(numbers)
+        print(res)
 
 if __name__ == "__main__":
     Main().run()

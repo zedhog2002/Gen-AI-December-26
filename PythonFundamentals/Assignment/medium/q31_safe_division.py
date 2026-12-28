@@ -23,15 +23,25 @@
 # ============================================================
 
 def safe_divide(a, b):
-    # Return a / b.
-    pass
+    try:
+        num_a = float(a)
+        num_b = float(b)
+        print(num_a / num_b)
+    except ValueError:
+        print("ValueError")
+    except ZeroDivisionError:
+        print("Cannot divide by zero")
+    return "Program Completed"
 
 
 class Main:
     def run(self):
-        # Accept two numbers, call safe_divide, handle errors, always print Program completed.
-        pass
+        a = input("Enter a number: ")
+        b = input("Enter another number: ")
+        res = safe_divide(a, b)
+        print(res)
 
 
 if __name__ == "__main__":
     Main().run()
+

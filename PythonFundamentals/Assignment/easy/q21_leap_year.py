@@ -21,14 +21,22 @@
 # ============================================================
 
 def is_leap_year(year):
-    # Return True if year is a leap year, otherwise False.
-    pass
+    if year % 4 == 0:
+        if year % 100 == 0:
+            if year % 400 == 0:
+                return True
+            else:
+                return False
+        else:
+            return True
+    else:
+        return False
 
 
 class Main:
     def run(self):
-        # Accept a year, call is_leap_year, print the result.
-        pass
+        year = int(input("Enter year: "))
+        print(is_leap_year(year))
 
 
 if __name__ == "__main__":

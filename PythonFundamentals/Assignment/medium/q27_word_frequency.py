@@ -25,14 +25,17 @@
 # ============================================================
 
 def word_frequency(sentence):
-    # Return a dictionary of word counts in first-seen order.
-    pass
+    freq = {}
+    for i in sentence.split():
+        freq[i] = freq.get(i, 0)+1
+    return freq
 
 
 class Main:
     def run(self):
-        # Accept a sentence, call word_frequency, print each word and count.
-        pass
+        sentence = input("Enter a sentence: ")
+        freq = word_frequency(sentence)
+        print(freq)
 
 
 if __name__ == "__main__":
